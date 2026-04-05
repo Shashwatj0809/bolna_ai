@@ -1,0 +1,4 @@
+# Copy this file to application.properties and fill in your keys
+server.port=8081
+bolna.api.key=YOUR_BOLNA_API_KEY_HERE
+bolna.agent.id=YOUR_BOLNA_AGENT_ID_HERE

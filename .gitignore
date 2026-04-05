@@ -1,0 +1,32 @@
+# === OS Files ===
+.DS_Store
+Thumbs.db
+
+# === IDE ===
+.idea/
+.vscode/
+*.iml
+*.swp
+
+# === Java / Maven ===
+backend/target/
+backend/*.log
+backend/boot.log
+backend/build.log
+backend/boot_output.txt
+backend/.mvn/wrapper/maven-wrapper.jar
+
+# === Secrets / Config with API Keys ===
+backend/src/main/resources/application.properties
+
+# === Node / Frontend ===
+frontend/node_modules/
+frontend/dist/
+frontend/.env
+frontend/.env.local
+
+# === Misc ===
+*.class
+*.jar
+*.war
+*.log
